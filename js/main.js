@@ -190,7 +190,10 @@ function renderSharedLayout() {
           <span>© <span data-current-year></span> SS TOKYO DRESSES</span>
           <span>Made in India <span aria-hidden="true">♥</span></span>
         </div>
-      </footer>`;
+      </footer>
+      <a class="meesho-link" href="https://www.meesho.com/SSTOKYODRESSES?_ms=3.0.1" target="_blank" rel="noopener noreferrer">
+        Shop on Meesho <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span>
+      </a>`;
   }
 
   document.querySelectorAll("[data-current-year]").forEach((element) => {
